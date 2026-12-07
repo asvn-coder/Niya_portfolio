@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Data Analyst & Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Port<span>folio.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode" title="Switch Theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <p class="hero-badge">Available for Internships &amp; Analyst Roles</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Your Name</span>
+        </h1>
+        <h2 class="hero-subtitle">
+          I'm a <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-description">
+          Turning raw datasets into clear visual stories, automated workflows, and actionable business insights using Excel, SQL, Python, Power BI, and Tableau.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>10+</h3>
+            <p>Data Projects</p>
+          </div>
+          <div class="stat-item">
+            <h3>5+</h3>
+            <p>Core Tools</p>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Insight Driven</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-card">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file-label">analyst_profile.py</span>
+          </div>
+          <pre class="code-body"><code><span class="kw">profile</span> = {
+  <span class="key">"role"</span>: <span class="str">"Aspiring Data Analyst"</span>,
+  <span class="key">"tools"</span>: [<span class="str">"Excel"</span>, <span class="str">"SQL"</span>, <span class="str">"Python"</span>, <span class="str">"Power BI"</span>, <span class="str">"Tableau"</span>],
+  <span class="key">"focus"</span>: <span class="str">"Dashboards &amp; Automation"</span>,
+  <span class="key">"open_to_work"</span>: <span class="bool">True</span>
+}
+
+<span class="fn">print</span>(<span class="str">"Ready to uncover insights!"</span>)</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Bridging Data &amp; Decision Making</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a detail-oriented student and aspiring Data Analyst passionate about cleaning complex datasets, building interactive dashboards, and creating automated tools that save time.
+          </p>
+          <p>
+            Whether it is designing an executive sales dashboard in Power BI, automating spreadsheet analysis in Excel, or querying databases with SQL and Python, I focus on clarity, accuracy, and real-world impact.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <h4>Data Visualization</h4>
+              <p>Interactive Power BI &amp; Tableau dashboards built for quick executive decisions.</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Spreadsheet &amp; Code Automation</h4>
+              <p>Custom Excel analyzers and Python scripts that eliminate repetitive manual tasks.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info-card reveal">
+          <h3>Quick Details</h3>
+          <ul class="info-list">
+            <li><span>Name:</span> <strong>Your Name</strong></li>
+            <li><span>Role:</span> <strong>Data Analyst / Student</strong></li>
+            <li><span>Location:</span> <strong>India</strong></li>
+            <li><span>Email:</span> <strong>your.email@example.com</strong></li>
+            <li><span>Status:</span> <strong class="status-open">Open to Opportunities</strong></li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">Download Resume / Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technical Stack</span>
+        <h2 class="section-title">Skills &amp; Tools</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>Microsoft Excel</h3>
+            <span>90%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div>
+          <p>Pivot Tables, XLOOKUP, Power Query, Dashboards, Data Cleaning</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>Power BI</h3>
+            <span>85%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+          <p>DAX, Data Modeling, Interactive KPI Reports, Drill-through Views</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>SQL</h3>
+            <span>80%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div>
+          <p>Joins, CTEs, Window Functions, Aggregations, Query Optimization</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>Python</h3>
+            <span>78%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="78%"></div></div>
+          <p>Pandas, NumPy, Matplotlib, Data Wrangling, Automation Scripts</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>Tableau</h3>
+            <span>75%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
+          <p>Calculated Fields, Storyboards, Geographic Maps, Filters</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-top">
+            <h3>HTML, CSS &amp; JavaScript</h3>
+            <span>75%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
+          <p>Responsive Layouts, Clean UI Design, Interactive Web Projects</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Featured Work</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="bi">Power BI</button>
+        <button class="filter-btn" data-filter="excel">Excel</button>
+        <button class="filter-btn" data-filter="python">Python &amp; SQL</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" data-category="bi">
+          <div class="project-banner banner-bi">
+            <span class="project-badge">Power BI</span>
+          </div>
+          <div class="project-body">
+            <h3>Super Store Sales Dashboard</h3>
+            <p>
+              End-to-end interactive Power BI dashboard tracking revenue, profit margins, regional performance, and shipping trends with dynamic slicers.
+            </p>
+            <div class="project-tags">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Data Modeling</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="link-btn">GitHub Repo &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" data-category="excel">
+          <div class="project-banner banner-excel">
+            <span class="project-badge">Excel</span>
+          </div>
+          <div class="project-body">
+            <h3>Automated Excel Data Analyzer</h3>
+            <p>
+              A streamlined spreadsheet analysis project designed to clean raw tabular data, compute KPIs automatically, and summarize business trends.
+            </p>
+            <div class="project-tags">
+              <span>Excel</span>
+              <span>Power Query</span>
+              <span>Pivot Tables</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="link-btn">View Project &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" data-category="python">
+          <div class="project-banner banner-python">
+            <span class="project-badge">Python &amp; SQL</span>
+          </div>
+          <div class="project-body">
+            <h3>Customer Retention &amp; SQL Analysis</h3>
+            <p>
+              Exploratory data analysis combining SQL queries and Python Pandas to uncover customer churn drivers and top-performing product categories.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Pandas</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="link-btn">View Notebook &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Have a project or opportunity in mind?</h3>
+          <p>
+            Feel free to reach out for collaborations, internships, data analysis projects, or just to say hello.
+          </p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <h4>Email</h4>
+                <p>your.email@example.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💼</span>
+              <div>
+                <h4>LinkedIn</h4>
+                <p>linkedin.com/in/yourprofile</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💻</span>
+              <div>
+                <h4>GitHub</h4>
+                <p>github.com/yourusername</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="currentYear"></span> Your Name. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
